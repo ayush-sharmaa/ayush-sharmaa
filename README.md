@@ -1,6 +1,6 @@
 <p align="center">
   Visitor count<br>
-  <img src="https://profile-counter.glitch.me/ayush-sharmaa/count.svg" />
+  <img src="https://profile-counter.glitch.me/ayush-sharmaa/count.svg" /> 
 </p>
 <h1 align="center">Hi 👋, I'm Ayush Sharma !</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ayush-sharmaa&label=Profile%20views&color=0e75b6&style=flat" alt="ayush-sharmaa" /> </p>wz
