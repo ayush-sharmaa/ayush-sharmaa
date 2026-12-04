@@ -8,7 +8,7 @@
 
 
 
-- 🔭 I’m currently working on **Competitive Pogramming**
+- 🔭 I’m currently working on **Competitive Pogramming** 
 
 - 🌱 I’m currently learning **Application development**
 
